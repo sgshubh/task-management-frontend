@@ -56,7 +56,7 @@ src/
 ## Clone Repository
 
 ```bash
-git clone https://gitlab.com/sgshubham04/task-management-frontend.git
+git clone https://github.com/sgshubh/task-management-frontend.git
 ```
 
 ## Navigate to frontend folder
